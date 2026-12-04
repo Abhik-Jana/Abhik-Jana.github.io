@@ -73,10 +73,11 @@ const PUBS = [
     authors: "Sai Krishna Jupally, Abhik Jana, Manoranjan Satpathy",
     venue: "IEEE GCON 2026, IIT Guwahati, India",
     link: "https://ieeexplore.ieee.org/document/11648232" },
-  { y: 2026, type: "Conference", soon: true,
+  { y: 2026, type: "Conference",
     title: "Prompt Expansion with Multimodal Models for Enhanced Scene Rendering",
     authors: "Akshay Sharma, Manoranjan Satpathy, Abhik Jana",
-    venue: "ICCAI 2026, Okinawa, Japan" },
+    venue: "ICCAI 2026, Okinawa, Japan",
+    link: "https://dl.acm.org/doi/10.1145/3821244.3821333"},
 
   // ----- 2025 -----
   { y: 2025, type: "Workshop",
